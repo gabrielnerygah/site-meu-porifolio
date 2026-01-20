@@ -1,0 +1,40 @@
+:root {
+    --bg-color: #0d0d0d;
+    --text-primary: #f2f2f2;
+    --text-dim: #666;
+    --accent: #00ffcc; /* Um ciano bem fino para detalhes */
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Grid de Engenheiro: linhas finas de 1px */
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1px;
+    background-color: #333; /* Cor da linha do grid */
+    border: 1px solid #333;
+}
+
+.item {
+    background-color: var(--bg-color);
+    padding: 20px;
+    transition: filter 0.5s ease;
+}
+
+.item:hover {
+    filter: sepia(0.3) contrast(1.1); /* Toque nostálgico no hover */
+}
+
+.technical-data {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.7rem;
+    color: var(--text-dim);
+    text-transform: uppercase;
+}
