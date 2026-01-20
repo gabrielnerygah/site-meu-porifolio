@@ -69,7 +69,7 @@ $projetos = [
             --mono: 'JetBrains Mono', monospace;
         }
 
-        * { margin: 0; padding: 0; box-space: border-box; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
 
         body {
             background-color: var(--bg);
